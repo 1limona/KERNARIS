@@ -1,0 +1,28 @@
+backend:
+  name: test-repo # Ko objaviš na GitHub, zamenjaš s "github"
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "novice"
+    label: "Novice"
+    folder: "data/novice"
+    create: true
+    slug: "najnovejsa-novica" # S tem zagotovimo fiksno ime za JS
+    format: "json"
+    fields:
+      - { label: "Naslov", name: "title", widget: "string" }
+      - { label: "Kratko besedilo", name: "description", widget: "text" }
+      - { label: "Slika", name: "image", widget: "image", required: false }
+
+  - name: "projekti"
+    label: "Projekti"
+    folder: "data/projekti"
+    create: true
+    slug: "najnovejsi-projekt" # Fiksno ime za projekt
+    format: "json"
+    fields:
+      - { label: "Naslov", name: "title", widget: "string" }
+      - { label: "Kratko besedilo", name: "description", widget: "text" }
+      - { label: "Slika", name: "image", widget: "image", required: false }
